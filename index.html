@@ -1,215 +1,443 @@
-<!DOCTYPE html>
-<html lang="fr">
-  <head>
-    <title>Profil de Jean Gaudiau - Développeur Web et Formateur React</title>
-    <meta charset="UTF-8" />
-    <meta name="description" content="Jean Gaudiau, expert en développement front-end spécialisé en React, formateur et fondateur de React-Formation. Découvrez mon parcours et mes compétences.">
-    <meta name="keywords" content="Jean Gaudiau, React, Développeur Front-End, Formation React, JavaScript, Développement Web">
-    <meta name="author" content="Jean Gaudiau">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="Kn1aXhkOlBXSwJ1UVgf5_t7_C9gCOgs-kdbpFPHZ5dI" />
-
-    <style>
-
-body {
-    font-family: 'Arial', sans-serif;
-    color: #333;
-    line-height: 1.6;
-    background-color: #fff; /* Fond clair pour un aspect plus joyeux */
-    margin: 0;
-    padding: 0;
-}
-
-/* En-tête */
-.header {
-    background-color: #1b7ff1; /* Bleu clair pour un look frais et moderne */
-    color: #fff;
-    padding: 20px 0;
-    text-align: center;
-}
-
-.header h1 {
-    margin: 0;
-}
-
-.header p {
-    margin: 10px 0 0;
-}
-
-/* Liens */
-
-a {
-    color: #0077cc; /* Bleu vif pour un bon contraste sur fond clair */
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
-    color: #005fa3; /* Bleu légèrement plus foncé au survol */
-}
-
-/* Liens dans l'en-tête */
-.header a {
-    color: #fff; /* Blanc pour un bon contraste sur fond foncé */
-    text-decoration: underline;
-}
-
-.header a:hover {
-    text-decoration: underline;
-        font-weight: 600;
-}
-
-/* Styles pour les expériences professionnelles */
-.company {
-    font-weight: bold;
-    font-size: 1.1em;
-    color: #275e8e;
-}
-
-/* Contenu principal */
-.main-content {
-    max-width: 800px;
-    margin: 20px auto;
-    padding: 20px;
-    background-color: #fafafa; /* Fond légèrement gris pour réduire le contraste */
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-/* Sections */
-.about, .experience, .skills, .education {
-    margin-bottom: 40px;
-}
-
-/* Titres de section */
-h2 {
-    color: #333;
-    border-bottom: 2px solid #eaeaea;
-    padding-bottom: 10px;
-}
-
-/* Liste des compétences */
-.skills ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-.skills ul li {
-    background: #e0e0e0; /* Gris clair pour les tags */
-    display: inline-block;
-    padding: 5px 10px;
-    margin: 5px;
-    border-radius: 5px;
-    font-size: 0.9em;
-}
-.profile-photo {
-    width: 150px; /* Ajustez la taille selon vos besoins */
-    height: 150px;
-    border-radius: 50%; /* Pour rendre la photo circulaire */
-    margin: 0 auto; /* Centrer la photo */
-    display: block;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    .main-content {
-        width: 90%;
-        padding: 10px;
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="A curated, searchable roadmap for building with AI: learn the fundamentals, ship agents, use spec-driven development, and find the right tools and skills.">
+  <title>AI Dev Atlas — learn to build with AI</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10131d;
+      --surface: #171b27;
+      --surface-raised: #1d2230;
+      --line: #2b3141;
+      --text: #f0f2f8;
+      --muted: #a0a8bb;
+      --subtle: #737d93;
+      --mint: #a7f3d0;
+      --violet: #c4b5fd;
+      --blue: #93c5fd;
+      --amber: #fcd59a;
+      --pink: #f9a8d4;
+      --radius: 18px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-}
-    </style>
-  </head>
-  <body>
-    <div class="header">
-        <img src="https://media.licdn.com/dms/image/C4D03AQFOmF3pgFBkKQ/profile-displayphoto-shrink_400_400/0/1530119054708?e=1710374400&v=beta&t=fXfnTTVREo8Yi2aQm3H-Xq0aMeXO_1nxqL60UsRnYEQ" alt="Jean Gaudiau" class="profile-photo">
-      <h1>Jean Gaudiau</h1>
-      <p>Expert React - Développeur Fullstack - Formateur</p>
-      <div class="links">
-        <a href="https://www.linkedin.com/in/jean-gaudiau-50b10439/"
-          >LinkedIn</a
-        >
-        | <a href="https://www.malt.fr/profile/jeangaudiau">Malt</a> |
-        <a href="https://react-formation.fr">react-formation.fr</a>
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 82% 4%, rgb(91 63 170 / 18%), transparent 34rem),
+        radial-gradient(ellipse at 8% 15%, rgb(20 124 105 / 13%), transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+    button, input, select { font: inherit; }
+    button, a, input, select { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .eyebrow {
+      color: var(--mint);
+      font-size: .73rem;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 22px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 780;
+      letter-spacing: -.025em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      aspect-ratio: 1;
+      place-items: center;
+      border: 1px solid rgb(167 243 208 / 45%);
+      border-radius: 11px;
+      background: linear-gradient(145deg, rgb(167 243 208 / 19%), rgb(196 181 253 / 15%));
+      color: var(--mint);
+      font-size: .95rem;
+    }
+
+    .topnav { display: flex; gap: 23px; color: var(--muted); font-size: .88rem; }
+    .topnav a { text-decoration: none; }
+    .topnav a:hover { color: var(--text); }
+
+    .hero { padding: 62px 0 38px; }
+
+    h1 {
+      max-width: 780px;
+      margin: 12px 0 13px;
+      font-size: clamp(2.4rem, 5.6vw, 4.3rem);
+      line-height: 1.02;
+      letter-spacing: -.06em;
+    }
+
+    h1 span {
+      background: linear-gradient(100deg, var(--mint), #b7c8ff 58%, var(--violet));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-copy { max-width: 620px; margin: 0; color: #b7bfd0; font-size: clamp(1rem, 1.6vw, 1.15rem); }
+    .section { padding: 43px 0; border-top: 1px solid rgb(66 73 91 / 48%); }
+    .section-heading { margin-bottom: 17px; }
+    h2 { margin: 7px 0 0; font-size: clamp(1.7rem, 3.4vw, 2.45rem); line-height: 1.1; letter-spacing: -.045em; }
+    .section-intro { max-width: 650px; margin: 7px 0 0; color: var(--muted); font-size: .9rem; }
+
+    .catalog { padding-top: 32px; }
+    .catalog-toolbar {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) minmax(150px, .45fr) minmax(180px, .65fr);
+      gap: 11px;
+      margin: 20px 0 12px;
+    }
+
+    .field { position: relative; }
+    .field label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+    .field input, .field select {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      border: 1px solid #373d4f;
+      border-radius: 11px;
+      background: #171b27;
+      color: var(--text);
+      font-size: .88rem;
+    }
+
+    .field input { padding-left: 42px; }
+    .field input::placeholder { color: #798398; }
+    .search-icon { position: absolute; top: 50%; left: 15px; color: #8f99ad; transform: translateY(-50%); pointer-events: none; }
+
+    .results-bar { display: flex; justify-content: space-between; gap: 12px; margin: 14px 0 10px; color: var(--muted); font-size: .81rem; }
+    .text-button { padding: 0; border: 0; background: none; color: var(--mint); cursor: pointer; font-size: inherit; }
+    .table-scroll { overflow-x: auto; border: 1px solid #34394a; border-radius: 13px; background: rgb(23 27 39 / 78%); }
+    .resource-table { width: 100%; min-width: 960px; border-collapse: collapse; text-align: left; }
+    .resource-table th, .resource-table td { padding: 13px 15px; border-bottom: 1px solid #303647; vertical-align: top; }
+    .resource-table th { position: sticky; top: 0; z-index: 1; background: #202534; color: #c7cedc; font-size: .72rem; font-weight: 750; letter-spacing: .07em; text-transform: uppercase; }
+    .resource-table td { color: #b6bfd0; font-size: .82rem; }
+    .resource-table tbody tr:last-child td { border-bottom: 0; }
+    .resource-table tbody tr:hover { background: rgb(255 255 255 / 3%); }
+    .resource-table tbody tr[hidden] { display: none; }
+    .resource-table td:first-child { width: 18%; color: var(--mint); font-size: .76rem; font-weight: 650; }
+    .resource-table td:nth-child(2) { width: 13%; white-space: nowrap; color: #c5ccda; font-size: .76rem; }
+    .resource-table td:nth-child(3) { width: 28%; }
+    .resource-table td:nth-child(4) { width: 41%; }
+    .resource-table td:nth-child(3) a { color: var(--text); font-weight: 700; text-decoration: none; }
+    .resource-table td:nth-child(3) a:hover { color: var(--mint); text-decoration: underline; }
+    .table-hint { margin: 8px 2px 0; color: var(--subtle); font-size: .73rem; }
+    .subject-section { margin-top: 25px; }
+    .subject-section:first-child { margin-top: 0; }
+    .subject-title { margin: 0 0 5px; font-size: 1.25rem; letter-spacing: -.025em; }
+    .subject-description { max-width: 760px; margin: 0 0 11px; color: var(--muted); font-size: .84rem; }
+    .subject-section[hidden] { display: none; }
+    .empty-state { display: none; padding: 35px 20px; border: 1px dashed #454d61; border-radius: 15px; color: var(--muted); text-align: center; }
+    .empty-state.visible { display: block; }
+    .site-footer { display: flex; justify-content: space-between; gap: 20px; padding: 25px 0 35px; border-top: 1px solid rgb(66 73 91 / 48%); color: var(--subtle); font-size: .77rem; }
+    .site-footer a { color: #b8c2d5; text-decoration: none; }
+    .site-footer a:hover { color: var(--mint); }
+
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 30px, 1120px); }
+      .topbar { padding-block: 16px; }
+      .topnav { gap: 13px; font-size: .78rem; }
+      .hero { padding: 42px 0 28px; }
+      .section { padding: 33px 0; }
+      .catalog-toolbar { grid-template-columns: 1fr 1fr; }
+      .field.search-field { grid-column: 1 / -1; }
+      .site-footer { flex-direction: column; gap: 9px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="AI Dev Atlas home">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>AI Dev Atlas</span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#library">Resource table</a>
+      <a href="README.md">About this directory</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="page-title">
+      <div>
+        <div class="eyebrow">Curated links for developers</div>
+        <h1 id="page-title">Build with AI.<br><span>Find a clear next step.</span></h1>
+        <p class="hero-copy">Search the table by topic or experience level. Read what each resource teaches before you open it.</p>
       </div>
-    </div>
+    </section>
 
-    <div class="main-content">
-      <div class="about">
-        <h2>À propos</h2>
-        <p>
-          Je suis un expert React et Fullstack sur Node/NestJS. Passionné par la
-          qualité et la fiabilité des applications, j'ai une expérience
-          significative dans le développement et la formation, avec un accent
-          particulier sur la résolution de problèmes complexes comme le scaling,
-          la qualité de code, l'accessibilité, le SEO et les performances des
-          applications.
-          Je suis disponible pour des missions freelance ou formation, en remote ou sur Paris.
-        </p>
+    <section class="wrap section catalog" id="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">AI development resources</div>
+          <h2 id="library-title">Find what you need</h2>
+          <p class="section-intro">Each subject has its own table and short description. Search, or filter by subject and experience level.</p>
+        </div>
+      </div>
+      <div class="catalog-toolbar" role="search">
+        <div class="field search-field">
+          <label for="search">Search the resource library</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Search resources, tools, or topics" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="level-filter">Filter by level</label>
+          <select id="level-filter">
+            <option value="all">All levels</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="subject-filter">Filter by subject</label>
+          <select id="subject-filter">
+            <option value="all">All subjects</option>
+            <option value="ai-fundamental">AI fundamental</option>
+            <option value="dev-with-ai">Dev with AI</option>
+            <option value="create-agent">Create Agent</option>
+            <option value="ai-data">AI data</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="results-bar">
+        <span id="results-count" aria-live="polite">Showing all resources</span>
+        <button class="text-button" id="reset-filters" type="button">Clear filters</button>
       </div>
 
-      <div class="experience">
-        <h2>Expérience professionnelle</h2>
-        <p>
-          <span class="company">Freelance - react-formation</span> (Oct. 2021 -
-          Présent)
-        </p>
-        <p>
-          En tant que développeur web fullstack et expert React, je propose des
-          formations et du mentorat sur React et je suis aussi disponible pour des missions freelance.
-          j'ai pu travailler avec différents clients comme : 
-            <ul>
-                <li>SNCF</li>
-                <li>DIOR</li>
-                <li>BAZARCHIC</li>
-                <li>SCALITY</li>
-                <li>KONECT</li>
-            </ul>
-        </p>
-
-        <p><span class="company">Swile</span> (Févr. 2021 - Oct. 2021)</p>
-        <p>
-          Développeur fullstack dans un environnement agile. Création d'un
-          espace dédié au CSE, mise en responsive de la partie e-commerce,
-          amélioration du site public. Stack incluant React, Docker, Next.js,
-          Nest.js.
-        </p>
-
-        <p><span class="company">Evaneos</span> (Janv. 2019 - Févr. 2021)</p>
-        <p>
-          Développeur front-end sur un outil pour agents de voyage. Travail sur
-          la performance et l'optimisation. Stack principale avec React, Redux,
-          API REST.
-        </p>
-
-        <p>
-          <span class="company">Sport Heroes Group</span> (Sept. 2016 - Déc.
-          2018)
-        </p>
-        <p>
-          Ingénieur développement Web dans un environnement agile. Création de
-          courses connectées pour des clients comme Lufthansa et Air France.
-          Stack incluant Angular, React, Node.js.
-        </p>
-
-        <p><span class="company">Santiane</span> (Mars 2015 - Sept. 2016)</p>
-        <p>
-          Développeur web full-stack, travaillant sur l'amélioration d'une
-          application pour courtiers en assurance et sur l'espace client. Stack
-          avec Angular, PHP, MySQL.
-        </p>
+      <template id="resource-data">
+        <table>
+          <tbody id="resource-list">
+            <tr id="google-ml-crash-course" class="resource-row" data-level="beginner intermediate" data-subject="ai-fundamental" data-search="google machine learning crash course fundamentals ml concepts interactive">
+              <td>AI fundamental</td><td>Learn AI fundamentals</td><td>Beginner</td><td><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google Machine Learning Crash Course ↗</a></td><td>Core ML ideas through short explanations, visualizations and exercises. Useful background, but you can skip it if you already know ML basics.</td>
+            </tr>
+            <tr id="hf-llm-course" class="resource-row" data-level="beginner intermediate advanced" data-subject="ai-fundamental" data-search="hugging face llm course transformers natural language processing open source">
+              <td>AI fundamental</td><td>Learn AI fundamentals</td><td>Beginner → Advanced</td><td><a href="https://huggingface.co/learn/llm-course/chapter1/1" target="_blank" rel="noopener noreferrer">Hugging Face LLM Course ↗</a></td><td>How language models and the Transformers ecosystem work, with practical chapters using models, datasets and tokenizers.</td>
+            </tr>
+            <tr id="deeplearning-short-courses" class="resource-row" data-level="beginner intermediate" data-subject="other" data-search="deep learning ai short courses hands on agents coding rag">
+              <td>Other</td><td>Learn a specific AI topic</td><td>Beginner → Intermediate</td><td><a href="https://www.deeplearning.ai/courses/" target="_blank" rel="noopener noreferrer">DeepLearning.AI Courses ↗</a></td><td>Browse short courses on topics like AI coding workflows, agents and retrieval; choose one relevant to your work.</td>
+            </tr>
+            <tr id="ai-hero" class="resource-row" data-level="beginner intermediate advanced" data-subject="dev-with-ai" data-search="matt pocock ai hero courses cohort tutorials ai engineering">
+              <td>Dev with AI</td><td>Learn AI engineering</td><td>All levels</td><td><a href="https://www.aihero.dev/" target="_blank" rel="noopener noreferrer">AI Hero by Matt Pocock ↗</a></td><td>Matt Pocock's learning platform for engineers building with AI: find courses, tutorials and events on practical AI engineering.</td>
+            </tr>
+            <tr id="openai-platform" class="resource-row" data-level="beginner intermediate advanced" data-subject="dev-with-ai" data-search="openai api quickstart first request model response code">
+              <td>Dev with AI</td><td>Make your first model request</td><td>Beginner → Intermediate</td><td><a href="https://platform.openai.com/docs/quickstart" target="_blank" rel="noopener noreferrer">OpenAI Developer Quickstart ↗</a></td><td>Set up an API key and call a model from code. The same request/response pattern applies across model providers.</td>
+            </tr>
+            <tr id="simon-willison-ai-coding" class="resource-row" data-level="beginner intermediate" data-subject="dev-with-ai" data-search="simon willison coding with llms daily workflow pair programming practical expectations">
+              <td>Dev with AI</td><td>Use AI in everyday coding</td><td>Beginner → Intermediate</td><td><a href="https://simonwillison.net/2025/Mar/11/using-llms-for-code/" target="_blank" rel="noopener noreferrer">Here's How I Use LLMs to Help Me Write Code ↗</a></td><td>A practitioner's working habits, expectations and examples for using an LLM as a coding assistant without handing over engineering judgment.</td>
+            </tr>
+            <tr id="aihero-agents-md" class="resource-row" data-level="beginner intermediate" data-subject="dev-with-ai" data-search="ai hero agents.md coding agent instructions repository context progressive disclosure">
+              <td>Dev with AI</td><td>Give a coding agent project context</td><td>Beginner → Intermediate</td><td><a href="https://www.aihero.dev/a-complete-guide-to-agents-md" target="_blank" rel="noopener noreferrer">A Complete Guide to AGENTS.md ↗</a></td><td>Explains what belongs in repository instructions, why oversized files hurt, and how to organize context so different coding agents can use it.</td>
+            </tr>
+            <tr id="learn-prompting" class="resource-row" data-level="beginner intermediate advanced" data-subject="ai-fundamental" data-search="learn prompting guide prompt engineering examples techniques models">
+              <td>AI fundamental</td><td>Learn prompt engineering</td><td>Beginner → Advanced</td><td><a href="https://learnprompting.org/docs/introduction" target="_blank" rel="noopener noreferrer">Learn Prompting: Introductory Course ↗</a></td><td>A structured, model-independent course on writing prompts, with examples and more advanced modules to explore as you gain experience.</td>
+            </tr>
+            <tr id="eugeneyan-patterns" class="resource-row" data-level="intermediate advanced" data-subject="ai-data" data-search="eugene yan llm patterns rag evals caching guardrails production systems">
+              <td>AI data</td><td>Choose patterns for an AI feature</td><td>Intermediate → Advanced</td><td><a href="https://eugeneyan.com/writing/llm-patterns" target="_blank" rel="noopener noreferrer">Patterns for Building LLM-Based Systems ↗</a></td><td>A practitioner overview of RAG, evaluations, caching, guardrails and user feedback. Helps you choose an approach based on the problem, not a particular vendor.</td>
+            </tr>
+            <tr id="openai-agents" class="resource-row" data-level="intermediate advanced" data-subject="create-agent" data-search="humanlayer 12 factor agents production agent principles tools context control flow">
+              <td>Create Agent</td><td>Design a production agent</td><td>Intermediate → Advanced</td><td><a href="https://www.humanlayer.dev/blog/12-factor-agents" target="_blank" rel="noopener noreferrer">12-Factor Agents: Principles for Reliable AI Software ↗</a></td><td>Practical principles for building reliable agentic software: keep control flow explicit, compose ordinary software with model calls, and design for real production use.</td>
+            </tr>
+            <tr id="anthropic-agents" class="resource-row" data-level="intermediate advanced" data-subject="create-agent" data-search="anthropic building effective agents workflows vs agents tools orchestration">
+              <td>Create Agent</td><td>Understand agent design</td><td>Intermediate → Advanced</td><td><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener noreferrer">Building Effective Agents ↗</a></td><td>Learn the difference between fixed workflows and agents that choose their own steps, common design patterns, and when simpler systems are better.</td>
+            </tr>
+            <tr id="mcp-intro" class="resource-row" data-level="beginner intermediate" data-subject="ai-fundamental" data-search="model context protocol mcp connect applications data tools servers">
+              <td>AI fundamental</td><td>Connect tools with MCP</td><td>Beginner → Intermediate</td><td><a href="https://modelcontextprotocol.io/introduction" target="_blank" rel="noopener noreferrer">Model Context Protocol: Introduction ↗</a></td><td>Understand how an MCP client connects an AI app to servers that expose tools and data, instead of building a separate integration for each app.</td>
+            </tr>
+            <tr id="mcp-build-server" class="resource-row" data-level="intermediate advanced" data-subject="ai-fundamental" data-search="model context protocol mcp build server tools resources prompts development">
+              <td>AI fundamental</td><td>Connect tools with MCP</td><td>Intermediate → Advanced</td><td><a href="https://modelcontextprotocol.io/docs/develop/build-server" target="_blank" rel="noopener noreferrer">Build an MCP Server ↗</a></td><td>Follow a tutorial to create a server that exposes tools to an MCP client, then connect it to a compatible host.</td>
+            </tr>
+            <tr id="spec-driven-development" class="resource-row" data-level="beginner intermediate advanced" data-subject="dev-with-ai" data-search="spec driven development sdd concept spec first source anchored generated code tools critique workflow">
+              <td>Dev with AI</td><td>Understand spec-driven development</td><td>Beginner → Advanced</td><td><a href="https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html" target="_blank" rel="noopener noreferrer">Spec-Driven Development: What Does It Mean? ↗</a></td><td>Explains writing specifications before AI-generated code, distinguishes different depths of SDD and surveys tools while remaining about the development approach.</td>
+            </tr>
+            <tr id="agent-skills" class="resource-row" data-level="beginner intermediate" data-subject="ai-fundamental" data-search="agent skills open standard find create skill SKILL.md">
+              <td>AI fundamental</td><td>Find or create a skill</td><td>Beginner → Intermediate</td><td><a href="https://agentskills.io/home" target="_blank" rel="noopener noreferrer">Agent Skills Open Format ↗</a></td><td>How a skill folder uses SKILL.md for instructions and can include scripts or references that an agent loads when relevant.</td>
+            </tr>
+            <tr id="matt-pocock-skills" class="resource-row" data-level="intermediate advanced" data-subject="ai-fundamental" data-search="matt pocock agent skills examples engineering process reusable instructions tdd spec">
+              <td>AI fundamental</td><td>Study practical agent skills</td><td>Intermediate → Advanced</td><td><a href="https://www.aihero.dev/5-agent-skills-i-use-every-day" target="_blank" rel="noopener noreferrer">Five Agent Skills I Use Every Day ↗</a></td><td>Walks through examples such as turning an idea into a spec and encoding TDD as repeatable instructions. Learn what makes a skill useful before adapting the pattern to another agent or repo.</td>
+            </tr>
+            <tr id="context-engineering" class="resource-row" data-level="intermediate advanced" data-subject="ai-fundamental" data-search="context engineering prompt engineering agents context tokens instructions tools skills memory">
+              <td>AI fundamental</td><td>Understand context engineering</td><td>Intermediate → Advanced</td><td><a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">Effective Context Engineering for AI Agents ↗</a></td><td>Explains how prompts, tools, retrieved information and conversation state combine into an agent's context—and how to choose what information it needs at each step.</td>
+            </tr>
+            <tr id="hamel-evals" class="resource-row" data-level="intermediate advanced" data-subject="other" data-search="hamel husain evaluate evals test llm product traces feedback">
+              <td>Other</td><td>Build useful LLM evaluations</td><td>Intermediate → Advanced</td><td><a href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener noreferrer">Your AI Product Needs Evals ↗</a></td><td>A practitioner guide to combining simple tests, trace review and human feedback to improve AI features. Apply the evaluation process with whichever tools you use.</td>
+            </tr>
+            <tr id="owasp-llm" class="resource-row" data-level="intermediate advanced" data-subject="other" data-search="owasp llm top 10 security risks generative ai applications">
+              <td>Other</td><td>Build safer AI apps</td><td>Intermediate → Advanced</td><td><a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications ↗</a></td><td>Review common LLM application risks, such as prompt injection and unsafe outputs, and use them as a checklist for design and testing.</td>
+            </tr>
+          </tbody>
+        </table>
+      </template>
+      <div id="subject-tables">
+        <section class="subject-section" data-subject-section="ai-fundamental" aria-labelledby="ai-fundamental-title">
+          <h3 class="subject-title" id="ai-fundamental-title">AI fundamental</h3>
+          <p class="subject-description">Learn the building blocks behind AI development: models, prompting, context, MCP connections and reusable skills.</p>
+          <div class="table-scroll">
+            <table class="resource-table">
+              <thead><tr><th scope="col">What you want to do</th><th scope="col">Level</th><th scope="col">Resource</th><th scope="col">What it helps you understand</th></tr></thead>
+              <tbody data-subject-body="ai-fundamental"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="subject-section" data-subject-section="dev-with-ai" aria-labelledby="dev-with-ai-title">
+          <h3 class="subject-title" id="dev-with-ai-title">Dev with AI</h3>
+          <p class="subject-description">Use AI tools while developing software: coding assistants, project specs, model APIs and application frameworks.</p>
+          <div class="table-scroll">
+            <table class="resource-table">
+              <thead><tr><th scope="col">What you want to do</th><th scope="col">Level</th><th scope="col">Resource</th><th scope="col">What it helps you understand</th></tr></thead>
+              <tbody data-subject-body="dev-with-ai"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="subject-section" data-subject-section="create-agent" aria-labelledby="create-agent-title">
+          <h3 class="subject-title" id="create-agent-title">Create Agent</h3>
+          <p class="subject-description">Build agents that can use tools, make decisions and handle multi-step tasks.</p>
+          <div class="table-scroll">
+            <table class="resource-table">
+              <thead><tr><th scope="col">What you want to do</th><th scope="col">Level</th><th scope="col">Resource</th><th scope="col">What it helps you understand</th></tr></thead>
+              <tbody data-subject-body="create-agent"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="subject-section" data-subject-section="ai-data" aria-labelledby="ai-data-title">
+          <h3 class="subject-title" id="ai-data-title">AI data</h3>
+          <p class="subject-description">Connect models to your own information with retrieval, search and data-grounded responses.</p>
+          <div class="table-scroll">
+            <table class="resource-table">
+              <thead><tr><th scope="col">What you want to do</th><th scope="col">Level</th><th scope="col">Resource</th><th scope="col">What it helps you understand</th></tr></thead>
+              <tbody data-subject-body="ai-data"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="subject-section" data-subject-section="other" aria-labelledby="other-title">
+          <h3 class="subject-title" id="other-title">Other</h3>
+          <p class="subject-description">Useful AI development resources that do not fit neatly into the four main subjects.</p>
+          <div class="table-scroll">
+            <table class="resource-table">
+              <thead><tr><th scope="col">What you want to do</th><th scope="col">Level</th><th scope="col">Resource</th><th scope="col">What it helps you understand</th></tr></thead>
+              <tbody data-subject-body="other"></tbody>
+            </table>
+          </div>
+        </section>
       </div>
+      <p class="table-hint">On a small screen, scroll the table horizontally to see every column. Choose “All subjects” to browse every group.</p>
+      <div class="empty-state" id="empty-state" role="status">No resources match. Try a different search or clear the filters.</div>
+    </section>
+  </main>
 
-      <div class="skills">
-        <h2>Compétences techniques</h2>
-        <ul>
-          <li>React (Hooks, Advanced Patterns, Concurrent Mode)</li>
-          <li>React-Router, React-Query</li>
-          <li>Redux, Jest</li>
-          <li>Next.js, Remix.js</li>
-          <li>Node.js (Express.js, Microservices)</li>
-          <li>RabbitMQ, MongoDB</li>
-          <li>API REST, Docker</li>
-        </ul>
-      </div>
-    </div>
-  </body>
+  <footer class="wrap site-footer">
+    <span>AI Dev Atlas · A searchable guide to building with AI.</span>
+    <span>Resource links are maintained in <a href="README.md">the project README</a>. Always check the source docs for the latest details.</span>
+  </footer>
+
+  <script>
+    (() => {
+      const searchInput = document.querySelector("#search");
+      const levelFilter = document.querySelector("#level-filter");
+      const subjectFilter = document.querySelector("#subject-filter");
+      const resourceData = document.querySelector("#resource-data");
+      const rows = [...resourceData.content.querySelectorAll(".resource-row")];
+      const subjectGroups = [
+        "ai-fundamental",
+        "dev-with-ai",
+        "create-agent",
+        "ai-data",
+        "other",
+      ];
+      const subjectSections = new Map(subjectGroups.map((value) => [
+        value,
+        document.querySelector(`[data-subject-section="${value}"]`),
+      ]));
+      const count = document.querySelector("#results-count");
+      const emptyState = document.querySelector("#empty-state");
+      const resetButton = document.querySelector("#reset-filters");
+
+      subjectGroups.forEach((value) => {
+        const section = subjectSections.get(value);
+        const tbody = section.querySelector("[data-subject-body]");
+        rows.filter((row) => row.dataset.subject === value).forEach((row) => {
+          row.classList.add("resource-row");
+          row.removeChild(row.cells[0]);
+          tbody.append(row);
+        });
+      });
+
+      function updateResults() {
+        const query = searchInput.value.trim().toLowerCase();
+        const level = levelFilter.value;
+        const subject = subjectFilter.value;
+        let visible = 0;
+        const visibleBySubject = new Map(subjectGroups.map((value) => [value, 0]));
+
+        rows.forEach((row) => {
+          const matchesLevel = level === "all" || row.dataset.level.split(" ").includes(level);
+          const matchesSubject = subject === "all" || row.dataset.subject === subject;
+          const searchable = `${row.textContent} ${row.dataset.search}`.toLowerCase();
+          const matchesSearch = !query || searchable.includes(query);
+          const show = matchesLevel && matchesSubject && matchesSearch;
+          row.hidden = !show;
+          if (show) {
+            visible += 1;
+            visibleBySubject.set(row.dataset.subject, visibleBySubject.get(row.dataset.subject) + 1);
+          }
+        });
+
+        subjectSections.forEach((section, subjectValue) => {
+          section.hidden = visibleBySubject.get(subjectValue) === 0;
+        });
+        count.textContent = `Showing ${visible} of ${rows.length} ${rows.length === 1 ? "resource" : "resources"}`;
+        emptyState.classList.toggle("visible", visible === 0);
+      }
+
+      searchInput.addEventListener("input", updateResults);
+      levelFilter.addEventListener("change", updateResults);
+      subjectFilter.addEventListener("change", updateResults);
+
+      resetButton.addEventListener("click", () => {
+        searchInput.value = "";
+        levelFilter.value = "all";
+        subjectFilter.value = "all";
+        updateResults();
+        searchInput.focus();
+      });
+
+      updateResults();
+    })();
+  </script>
+</body>
 </html>
