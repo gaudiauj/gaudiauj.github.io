@@ -1,6 +1,6 @@
 ---
 name: plan-feature
-description: Prepare an evidence-based software feature proposal with source gathering, code investigation, clarification, acceptance criteria, dependency-aware planning and review. Use for feature planning or implementation requests needing a proposal first; continue implementation when authorized using the bundled execution and verification guidance.
+description: Prepare an evidence-based software feature proposal with source gathering, code investigation, clarification, acceptance criteria, independent implementation steps, difficulty-based subagent assignments and review. Use for feature planning or implementation requests needing a proposal first; continue implementation when authorized using the bundled execution and verification guidance.
 ---
 
 # Plan a feature
@@ -24,6 +24,24 @@ Infer the requested mode from the user's instructions. A planning request alone 
 implementation. If mode is unclear, prepare the proposal and clarify only the authorization needed
 before changing application code. Preserve authorization already supplied in the session.
 
+## Deliverables and execution contract
+
+- `context.md` explains what will be built and why, with links to the requirements and documentation.
+- `plan.md` lists every implementation step, prerequisites, parallel peers, difficulty 1–5,
+  model tier, minimal delegate context, verification and the final three verification assignments.
+- `clarification.md` records unresolved questions after documentation-first, code-second research;
+  ask the human those questions rather than leaving them buried in the file.
+- An ADR is conditional on a significant architectural choice. Draft it and obtain explicit human
+  confirmation before implementing that decision; ordinary changes do not need an ADR.
+- `conversation.md` records chat information that materially changes the feature or its decisions.
+- `done.md` records implementation activity as it happens, why it happened, evidence and what remains.
+
+Prefer an implementation subagent for each independently executable step and a separate verifier
+for its focused E2E outcome when feasible. After integration, assign three distinct final roles:
+automated tests, full code/ADR review and manual verification. Use available, permitted agents and
+models; document a concrete fallback when capabilities are unavailable. Planning-only mode describes
+these assignments without executing implementation or its verification.
+
 ## Sequence
 
 Read each linked instruction before carrying out its step.
@@ -41,5 +59,6 @@ Read each linked instruction before carrying out its step.
 Completion means each requirement has a stable acceptance criterion, an implementation step and
 a verification method, or an explicit blocker with an owner. Proposed requirements stay labeled as proposals.
 
-[Model selection](references/model-selection.md) and [subagents](references/subagents.md) are conditional guidance;
-this workflow does not itself authorize model changes or delegation.
+Read [model selection](references/model-selection.md) and [delegation](references/subagents.md)
+when designing step assignments and before dispatch. This workflow requests delegation where the
+session permits it; it cannot override governing restrictions or make unavailable models available.

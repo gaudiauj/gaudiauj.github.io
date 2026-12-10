@@ -30,6 +30,15 @@ Working evidence for [context](context.md) and [plan](plan.md). Use **Fact (user
 
 ## 6. Missing information
 
+{{For every unresolved question, record documentation checked first (initial prompt, supplied designs,
+knowledge base, specs/ADRs), then code/tests checked. Summarize evidence and access gaps. Ask the human
+the remaining questions; record when asked and the answer/status, linking the material conversation entry.}}
+
+| Question ID | Documentation checked / result | Code/tests checked / result | Asked to human / answer reference |
+| --- | --- | --- | --- |
+| M1 | {{exact locations, findings, unavailable evidence}} | {{paths/symbols and findings}} | {{date/question or pending; conversation entry and answer}} |
+
+
 | ID  | Open question / evidence gap | Owner    | Impact / ACs / steps | Resolution needed               | Default / readiness                    |
 | --- | ---------------------------- | -------- | -------------------- | ------------------------------- | -------------------------------------- |
 | M1  | {{gap}}                      | {{role}} | {{affected work}}    | {{specific answer or evidence}} | {{none, or reversible default; A/B/C}} |

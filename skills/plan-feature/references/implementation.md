@@ -6,17 +6,26 @@ Create `done.md` from [the journal template](templates/done.md) when implementat
 
 ## Difficulty and dependency waves
 
-| Difficulty | Meaning                                                            |
-| ---------- | ------------------------------------------------------------------ |
-| 1          | Mechanical copy/configuration change with clear existing ownership |
-| 2          | Small change following an established pattern                      |
-| 3          | Feature spanning a few modules with meaningful tests               |
-| 4          | New integration/pattern or complex failure/concurrency behavior    |
-| 5          | Cross-system, security/privacy-sensitive or hard-to-reverse change |
+Use the difficulty scale and model mapping in [model selection](model-selection.md). Before dispatch,
+check each step's prerequisites, readiness, parallel peers, owned paths, minimal context and selected
+available model. Follow [delegation and verification assignments](subagents.md).
 
 Execute prerequisite steps before dependents. Group A proceeds; group B uses only the explicitly
-recorded reversible default; group C waits for its required resolution. Keep independent work moving.
-Use waves for ordering and ownership, with [delegation](subagents.md) only when authorized.
+recorded reversible default; group C waits for resolution, including confirmation of a new major ADR.
+Prefer one subagent per step and run ready independent steps in parallel within tool/resource limits.
+Do not force concurrency across shared writes or shared test resets. Use the coordinating agent as an
+explicitly recorded fallback when agents or model selection are unavailable.
+
+For each step:
+
+1. Dispatch the bounded implementation brief and record executor/model, start state and activity.
+2. Inspect and integrate its returned diff and result; record changes, reasons and deviations.
+3. Assign a different verifier the focused E2E outcome where feasible. Record pass, fail, unavailable
+   or not applicable with evidence. A journey blocked on later integration remains pending until then;
+   run useful lower-level checks now without pretending they prove that journey.
+4. Fix confirmed failures, rerun affected proof, update remaining work and unblock eligible dependents.
+
+Keep `done.md` current after actions and delegate reports, not merely at the end of this loop.
 
 Reuse existing behavior and extend its owner. Validate at trust boundaries, preserve manual overrides
 and provenance, and keep source permissions and applicable client/server or service boundaries intact. Do not bypass
@@ -61,6 +70,21 @@ Associate final browser proof with each applicable AC. Group overlapping checks 
 redundant journeys for every small step. Mark backend/config/docs-only steps **not applicable** with a
 reason. If the browser or environment is unavailable, state the missing proof and do not claim a pass.
 Distinguish lab accessibility/performance observations from certification or field p75 measurements.
+
+## Final verification assignments
+
+After implementation and integration, capture one code state including new files. Use three distinct
+subagents when possible, following [the final assignment contract](subagents.md#final-three-assignments):
+
+1. Run automated feature tests and required repository checks.
+2. Review the complete feature diff and verify compliance with applicable project and feature ADRs.
+3. Manually exercise the actual interface against the user journeys and ACs when access permits.
+
+These roles are separate from step checks. Run them in parallel only when state, environments and data
+are compatible; otherwise serialize. Record each executor/model, exact state, commands/observations,
+AC/ADR coverage, findings and limits. If a capability is unavailable, perform the viable fallback and
+leave the missing independent/manual proof visible. Never report three checks passed merely because
+the same agent reran one check. Fix confirmed defects and repeat only proof invalidated by the fixes.
 
 ## Review, failures and deviations
 

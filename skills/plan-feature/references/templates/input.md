@@ -15,8 +15,14 @@ Sources: {{repository docs, issue/PR links, official contracts, optional designs
 Scope / non-goals: {{known boundaries}}
 Constraints: {{locales, user roles, source permissions, deployment or data requirements}}
 Authorization / unresolved decisions: {{what is already authorized and any known gates}}
+Agent/model constraints, if any: {{available tools/models, concurrency, access; otherwise discover in session}}
 
 Create separate proposal files in the repository’s feature-document location (default docs/features/{{FEATURE-ID}}/) using the bundled templates.
-Investigate the repository before asking questions. Record facts, inferences, gaps and evidence.
+Resolve questions from documentation first, then code; write remaining questions in clarification.md
+and ask me. Record facts, inferences, gaps and evidence. Plan independent steps and parallel peers,
+assign difficulty 1–5 and suitable model tiers, and provide minimal subagent briefs. Plan focused E2E
+verification per step where possible and three separate final test/code-ADR-review/manual assignments.
+Ask me to confirm new major architectural ADRs. Log impactful chat in conversation.md and ongoing
+implementation activity, reasons, results and remaining work in done.md.
 In planning-only mode, finish with the proposal. For authorized implementation, continue unblocked work.
 ```

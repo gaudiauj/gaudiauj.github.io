@@ -4,8 +4,9 @@ Review each meaningful step diff against its ACs, contracts and invariants; then
 feature diff for interactions between steps. Include untracked/new files. Identify the base revision
 and reviewed revision or captured working diff so the review's scope is reproducible.
 
-Use an independent read-only reviewer when delegation is authorized and available. Otherwise the main
-session reviews and explicitly records that limitation. This document does not authorize delegation.
+Use a dedicated read-only code-review subagent for the final complete diff when delegation is permitted
+and available, separate from the automated test runner and manual verifier. Otherwise the coordinator
+reviews and explicitly records the limitation. Follow [delegation rules](subagents.md).
 Review can accompany independent checks when their environments and ownership do not conflict.
 
 Report confirmed material defects introduced by the change: a failed AC, broken existing consumer,
@@ -13,7 +14,9 @@ data loss, unsafe migration, security/privacy regression or incorrect source/pri
 For each finding give file and line, triggering conditions, impact and supporting evidence. Separate
 unverified concerns and evidence gaps from confirmed defects; omit stylistic preferences and speculative refactors.
 
-Check applicable ADR decisions against code/tests, identifying missing proof or recorded exceptions.
+Inspect applicable accepted project and feature ADRs, not just records created for this feature. Map
+each relevant decision to code/tests and check for contradictions, unconfirmed new architectural choices,
+missing proof or recorded exceptions. Identify the ADR and exact requirement in every conformance finding.
 If no material finding is supported, report **No major issues found** with the actual review scope.
 This is not a claim that unperformed tests passed.
 

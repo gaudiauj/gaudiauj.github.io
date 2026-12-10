@@ -1,6 +1,8 @@
 # {{FEATURE-ID}} — Conversation log
 
-Material exchanges actually observed, in chronological order. Append corrections; keep prior entries.
+Material exchanges actually observed, in chronological order. Include information that changes the
+context, plan, clarification, ADR or implementation in a consequential way. Omit acknowledgements,
+routine status chatter and repetition without impact. Append corrections; keep prior entries.
 This log records context/scope/authorization, while the implementation journal records work and checks.
 
 ## Timeline
@@ -14,7 +16,7 @@ This log records context/scope/authorization, while the implementation journal r
 - **When / participants:** {{timestamp and roles; no unnecessary personal data}}.
 - **Observed exchange:** {{quote or faithful paraphrase, with source when external}}.
 - **Status:** {{Open / answered / superseded by later entry}}.
-- **Effect:** {{AC/M/D/R IDs, scope/authorization affected, or none}}.
+- **Effect:** {{what materially changes and why; AC/M/D/R IDs, scope, implementation or authorization affected}}.
 - **Documents updated:** {{file and section; link only to files that exist}}.
 - **Next owner/action:** {{role and action, or none}}.
 

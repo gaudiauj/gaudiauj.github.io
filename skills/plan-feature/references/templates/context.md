@@ -6,6 +6,12 @@
 
 {{Who encounters the problem, what happens today, and the observable improvement. Plain language.}}
 
+## Existing and proposed behavior
+
+{{Explain what is already built versus what this feature will add or change, and why. Cite the
+relevant existing docs/code and link the requirements/designs/contracts that define the intended
+outcome. Keep inference/proposal labels visible; this is the shared human-readable feature context.}}
+
 ## User stories and scope
 
 - As {{beneficiary}}, I can {{outcome}} so that {{benefit}}.

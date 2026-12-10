@@ -1,10 +1,12 @@
 # {{Decision title}}
 
 **Status:** {{Proposed / Accepted with actual decision evidence}} · **Date:** {{YYYY-MM-DD}}
-**Scope:** {{feature or project-wide}} · **Decision owner:** {{role and evidence when resolved}}
+**Scope:** {{feature or project-wide}} · **Decision owner:** {{human decision-maker and evidence when resolved}}
+**Human confirmation:** {{Pending, or explicit confirmation reference/date and conversation entry}}
+**Affected plan steps:** {{step IDs blocked until confirmation, or existing approval evidence}}
 
 {{One to three sentences: the context, chosen approach and why. Describe the real tradeoff.
-Keep the choice proposed until it is actually resolved.}}
+Keep the choice proposed until the human explicitly confirms it; general implementation permission is not confirmation.}}
 
 ## Considered options
 

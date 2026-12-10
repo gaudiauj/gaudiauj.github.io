@@ -12,6 +12,8 @@ one is needed; do not start implementation.
 
 For **authorized implementation**, continue unblocked steps using [implementation guidance](implementation.md).
 At final handoff, report AC coverage with evidence, material deviations, unresolved findings and deployment
-status only if observed. Update affected canonical specs and the existing project progress record, if any.
+status only if observed. Include the separate automated-test, full code/ADR-review and manual-verification
+results, identifying unavailable evidence and actual executors. Link `done.md` with its remaining-work
+checkpoint so another engineer can resume. Update affected canonical specs and the existing project progress record, if any.
 Keep the response concise; the feature documents carry the detail. A feature blocked by permission
 is incomplete, even if its independent steps are done.
