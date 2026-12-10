@@ -28,6 +28,7 @@ Use AI tools while developing software: coding assistants, project specs, model 
 | Use AI in everyday coding | Beginner → Intermediate | [Here's How I Use LLMs to Help Me Write Code](https://simonwillison.net/2025/Mar/11/using-llms-for-code/) | A practitioner's working habits, expectations and examples for using an LLM as a coding assistant without handing over engineering judgment. |
 | Give a coding agent project context | Beginner → Intermediate | [A Complete Guide to AGENTS.md](https://www.aihero.dev/a-complete-guide-to-agents-md) | Explains what belongs in repository instructions, why oversized files hurt, and how to organize context so different coding agents can use it. |
 | Understand spec-driven development | Beginner → Advanced | [Spec-Driven Development: What Does It Mean?](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) | Explains writing specifications before AI-generated code, distinguishes different depths of SDD and surveys tools while remaining about the development approach. |
+| Plan a feature with an agent | Intermediate → Advanced | [Plan Feature skill](skills/plan-feature/SKILL.md) | A self-contained, project-agnostic skill that turns a feature request into an evidence-based proposal with acceptance criteria, an implementation plan and verification. Continues implementation when authorized; requires no other skills. |
 
 ## Create Agent
 
